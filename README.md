@@ -180,8 +180,8 @@ http://127.0.0.1:8000/
 | Unsupported recipient network | Handle provider rejection | Failure notification displayed | Passed |
 | Valid SMS request | Submit SMS to provider | SMS successfully submitted | Passed |
 | Actual SMS delivery | Recipient receives SMS | SMS received on a TM mobile number | Passed |
-| Network connection error | Display connection error | Not yet tested | Pending |
-| Incorrect API token | Handle authentication failure | Not yet tested | Pending |
+| Network connection error | Display connection error | Connection error displayed correctly | Passed |
+| Incorrect API token | Handle authentication failure | Authentication failure handled correctly | Passed |
 
 ## Security Measures
 
